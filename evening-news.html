@@ -7,28 +7,32 @@
     <title>EPK | Evening News | disquette•s & JD Bolland</title>
     <meta name="description" content="Electronic press kit for Evening News by disquette•s & JD Bolland.">
     <meta name="theme-color" content="#ff0066">
+    <link rel="canonical" href="https://disquettesmusic.netlify.app/evening-news.html">
 
-    <link rel="icon" sizes="16x16" href="/images/favicon.png" type="image/png">
-    <link rel="icon" sizes="32x32" href="/images/favicon.png" type="image/png">
-    <link rel="icon" sizes="128x128" href="/images/favicon-128x128.png">
-    <link rel="stylesheet" href="common/style.css">
-    <link rel="stylesheet" href="epk.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png">
+    <link rel="icon" type="image/png" sizes="128x128" href="/images/favicon-128x128.png">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400..700&family=Space+Mono:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="common/style.css">
+    <link rel="stylesheet" href="common/epk.css">
 
     <meta property="og:title" content="Evening News — disquette•s & JD Bolland">
     <meta property="og:description" content="Electronic press kit for Evening News.">
     <meta property="og:type" content="music.song">
-    <meta property="og:image" content="/images/epk/evening-news-cover.jpg">
+    <meta property="og:url" content="https://disquettesmusic.netlify.app/evening-news.html">
+    <meta property="og:site_name" content="disquette•s">
+    <meta property="og:image" content="https://disquettesmusic.netlify.app/images/evening-news.jpg">
 
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "MusicRecording",
       "name": "Evening News",
+      "image": "https://disquettesmusic.netlify.app/images/evening-news.jpg",
       "byArtist": [
         {"@type": "Person", "name": "Luigi Porcino", "alternateName": "disquette•s"},
         {"@type": "Person", "name": "JD Bolland"}
@@ -41,67 +45,72 @@
       ]
     }
     </script>
+
+    <script defer src="common/main.js"></script>
 </head>
 
 <body>
-<header id="header">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header id="header" data-sticky-offset="375">
     <div class="container">
         <div class="header-inner">
             <div class="logo-container">
                 <div class="logo">
-                    <span><img src="./images/favicon-128x128.png" alt="Logo"> disquette•s</span>
+                    <span><img src="./images/favicon-128x128.png" alt="" width="32" height="32"> disquette•s</span>
                     <span class="sub"></span>
                 </div>
-                <span class="cursor"></span>
+                <span class="cursor" aria-hidden="true"></span>
             </div>
 
-            <button class="mobile-menu-toggle" aria-label="Toggle menu">
-                <i class="fas fa-bars"></i>
+            <button class="mobile-menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+                <i class="fas fa-bars" aria-hidden="true"></i>
             </button>
 
-            <nav>
-                <ul class="nav-links">
+            <nav aria-label="Main">
+                <ul class="nav-links" id="nav-links">
                     <li><a href="index.html">home</a></li>
                     <li><a href="collaborate.html">collaborate</a></li>
                     <li><a href="music.html">music</a></li>
-                    <li><a href="evening-news.html" class="active">epk</a></li>
+                    <li><a href="evening-news.html" class="active" aria-current="page">epk</a></li>
                 </ul>
             </nav>
 
             <div class="header-social desktop-only">
                 <a href="https://disquette-s.bandcamp.com/" target="_blank" rel="noopener" class="social-icon-header" aria-label="Bandcamp">
-                    <i class="fab fa-bandcamp"></i>
+                    <i class="fab fa-bandcamp" aria-hidden="true"></i>
                 </a>
                 <a href="https://open.spotify.com/intl-it/artist/0l0cLSyeAbCRXY4sxkH9kl" target="_blank" rel="noopener" class="social-icon-header" aria-label="Spotify">
-                    <i class="fab fa-spotify"></i>
+                    <i class="fab fa-spotify" aria-hidden="true"></i>
                 </a>
                 <a href="https://www.instagram.com/disquettepop/" target="_blank" rel="noopener" class="social-icon-header" aria-label="Instagram">
-                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-instagram" aria-hidden="true"></i>
                 </a>
                 <a href="https://music.apple.com/it/artist/disquette-s/1380749859" target="_blank" rel="noopener" class="social-icon-header" aria-label="Apple Music">
-                    <i class="fab fa-apple"></i>
+                    <i class="fab fa-apple" aria-hidden="true"></i>
                 </a>
                 <a href="https://www.youtube.com/@disquettes" target="_blank" rel="noopener" class="social-icon-header" aria-label="YouTube">
-                    <i class="fab fa-youtube"></i>
+                    <i class="fab fa-youtube" aria-hidden="true"></i>
                 </a>
             </div>
         </div>
     </div>
 </header>
 
-<main>
+<main id="main">
     <section class="epk-hero">
         <div class="container">
             <div class="epk-kicker">electronic press kit / 2026</div>
 
             <div class="epk-hero-grid">
                 <div class="epk-artwork">
-                    <img src="./images/evening-news.png"
-                         alt="Evening News cover artwork">
+                    <img src="./images/evening-news.jpg"
+                         alt="Evening News cover artwork"
+                         width="1200" height="1200" fetchpriority="high">
                 </div>
 
                 <div class="epk-intro">
-                    <p class="epk-label">disquette•s & JD Bolland</p>
+                    <p class="epk-label">disquette•s &amp; JD Bolland</p>
                     <h1>Evening News</h1>
                     <p class="epk-deck">A late-night collaboration built around mid-1980s jazz-funk and city pop influences, filtered through a modern house music sensibility.</p>
 
@@ -109,7 +118,7 @@
                         <div class="audio-player-heading">
                             <span>listen</span>
                         </div>
-                        <audio controls preload="auto">
+                        <audio controls preload="metadata">
                             <source src="./music/Evening_News.mp3" type="audio/mpeg">
                             Your browser does not support the audio element.
                         </audio>
@@ -146,7 +155,7 @@
             <div class="bio-grid">
                 <article class="bio-card">
                     <div class="bio-photo">
-                        <img src="./images/disquettes-profile.png" alt="disquette•s — Luigi Porcino">
+                        <img src="./images/disquettes-profile.jpg" alt="disquette•s — Luigi Porcino" width="768" height="768" loading="lazy" decoding="async">
                     </div>
                     <div class="bio-content">
                         <p class="bio-name">disquette•s</p>
@@ -157,7 +166,7 @@
 
                 <article class="bio-card">
                     <div class="bio-photo">
-                        <img src="./images/evening_news_papers_headshot.PNG" alt="JD Bolland">
+                        <img src="./images/evening_news_papers_headshot.jpg" alt="JD Bolland" width="840" height="612" loading="lazy" decoding="async">
                     </div>
                     <div class="bio-content">
                         <p class="bio-name">JD Bolland</p>
@@ -186,14 +195,10 @@
                     <figcaption>JD Bolland — press photo</figcaption>
                 </figure>
             </div>
-
-
-
         </div>
     </section>
-            -->
+-->
 
-            
     <section class="epk-section epk-section-alt">
         <div class="container">
             <div class="section-header">
@@ -214,7 +219,7 @@
                     <p>disquette•s &amp; JD Bolland</p>
                 </div>
                 <div>
-                    <p class="credit-label">Lyrics, vocals & vocal arrangements by</p>
+                    <p class="credit-label">Lyrics, vocals &amp; vocal arrangements by</p>
                     <p>JD Bolland</p>
                 </div>
                 <div>
@@ -256,32 +261,31 @@
             <div class="footer-grid">
                 <div>
                     <div class="logo footer-logo">
-                        <span><img src="./images/favicon-128x128.png" alt="Logo"> disquette•s</span>
+                        <span><img src="./images/favicon-128x128.png" alt="" width="32" height="32" loading="lazy"> disquette•s</span>
                     </div>
 
-              
                     <div class="footer-social">
-                        <a href="https://disquette-s.bandcamp.com/" target="_blank" class="social-icon">
-                            <i class="fab fa-bandcamp"></i>
+                        <a href="https://disquette-s.bandcamp.com/" target="_blank" rel="noopener" class="social-icon" aria-label="Bandcamp">
+                            <i class="fab fa-bandcamp" aria-hidden="true"></i>
                         </a>
-                        <a href="https://open.spotify.com/intl-it/artist/0l0cLSyeAbCRXY4sxkH9kl" target="_blank" class="social-icon">
-                            <i class="fab fa-spotify"></i>
+                        <a href="https://open.spotify.com/intl-it/artist/0l0cLSyeAbCRXY4sxkH9kl" target="_blank" rel="noopener" class="social-icon" aria-label="Spotify">
+                            <i class="fab fa-spotify" aria-hidden="true"></i>
                         </a>
-                        <a href="https://soundcloud.com/disquettes" target="_blank" class="social-icon">
-                            <i class="fab fa-soundcloud"></i>
+                        <a href="https://soundcloud.com/disquettes" target="_blank" rel="noopener" class="social-icon" aria-label="SoundCloud">
+                            <i class="fab fa-soundcloud" aria-hidden="true"></i>
                         </a>
-                        <a href="https://www.instagram.com/disquettepop/" target="_blank" class="social-icon">
-                            <i class="fab fa-instagram"></i>
+                        <a href="https://www.instagram.com/disquettepop/" target="_blank" rel="noopener" class="social-icon" aria-label="Instagram">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
                         </a>
-                        <a href="https://music.apple.com/it/artist/disquette-s/1380749859" target="_blank" class="social-icon">
-                            <i class="fab fa-apple"></i>
+                        <a href="https://music.apple.com/it/artist/disquette-s/1380749859" target="_blank" rel="noopener" class="social-icon" aria-label="Apple Music">
+                            <i class="fab fa-apple" aria-hidden="true"></i>
                         </a>
-                        <a href="https://www.youtube.com/@disquettes" target="_blank" class="social-icon">
-                            <i class="fab fa-youtube"></i>
+                        <a href="https://www.youtube.com/@disquettes" target="_blank" rel="noopener" class="social-icon" aria-label="YouTube">
+                            <i class="fab fa-youtube" aria-hidden="true"></i>
                         </a>
                     </div>
                 </div>
-                
+
                 <div>
                     <h3 class="footer-heading">Navigation</h3>
                     <ul class="footer-links">
@@ -290,63 +294,20 @@
                         <li><a href="music.html">Music</a></li>
                     </ul>
                 </div>
-                
+
                 <div>
                     <h3 class="footer-heading">Contact</h3>
                     <ul class="footer-links">
                         <li><a href="mailto:disquettesmusic@gmail.com">disquettesmusic@gmail.com</a></li>
-                        <li><a href="https://soundbetter.com/profiles/125093-luigi-porcino" target="_blank">SoundBetter</a></li>
+                        <li><a href="https://soundbetter.com/profiles/125093-luigi-porcino" target="_blank" rel="noopener">SoundBetter</a></li>
                     </ul>
                 </div>
             </div>
-            
+
             <div class="copyright">
                 <p>&copy; Design by disquette•s</p>
             </div>
         </div>
     </footer>
-
-<script>
-    const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
-    const navLinks = document.querySelector('.nav-links');
-
-    if (mobileMenuToggle && navLinks) {
-        mobileMenuToggle.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-        });
-    }
-
-    document.addEventListener('DOMContentLoaded', function () {
-        const header = document.getElementById('header');
-        const scrollThreshold = 375;
-        let headerHeight;
-        let isSticky = false;
-
-        function measureHeaderHeight() {
-            if (!isSticky) headerHeight = header.offsetHeight;
-        }
-
-        function handleNavigation() {
-            if (!headerHeight) measureHeaderHeight();
-
-            if (window.scrollY > scrollThreshold) {
-                if (!isSticky) {
-                    document.body.style.paddingTop = headerHeight + 'px';
-                    header.classList.add('sticky-nav');
-                    isSticky = true;
-                }
-            } else if (isSticky) {
-                header.classList.remove('sticky-nav');
-                document.body.style.paddingTop = '0';
-                isSticky = false;
-            }
-        }
-
-        window.addEventListener('scroll', handleNavigation);
-        window.addEventListener('resize', measureHeaderHeight);
-        measureHeaderHeight();
-        handleNavigation();
-    });
-</script>
 </body>
 </html>

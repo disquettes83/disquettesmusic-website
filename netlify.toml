@@ -1,0 +1,27 @@
+# Static site: no build step, the repository root is published as-is.
+# Security headers applied by Netlify to every response.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Strict-Transport-Security = "max-age=31536000"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+    # Allowed third parties: Google Fonts, Font Awesome (cdnjs), Umami analytics,
+    # Spotify / YouTube / Mixcloud embeds. Add new embed hosts to frame-src.
+    Content-Security-Policy = """
+      default-src 'self';
+      script-src 'self' https://cloud.umami.is;
+      style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com;
+      font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+      img-src 'self' data:;
+      media-src 'self';
+      connect-src 'self' https://cloud.umami.is https://gateway.umami.is;
+      frame-src https://open.spotify.com https://www.youtube-nocookie.com https://player-widget.mixcloud.com https://www.mixcloud.com;
+      frame-ancestors 'none';
+      base-uri 'self';
+      form-action 'self';
+      object-src 'none';
+      upgrade-insecure-requests
+    """

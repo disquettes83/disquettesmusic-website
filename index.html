@@ -4,140 +4,148 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>disquette•s | Electronic Music Producer</title>
-    
+
     <!-- Meta tags -->
     <meta name="description" content="disquette•s - Electronic music producer. Discover the latest productions, remixes and collaboration opportunities.">
     <meta name="keywords" content="disquette•s, electronic music, producer, dj, house, chillwave, synthwave, retro, retrowave, 80s, italo disco, synth pop, remix, collaboration, production">
     <meta name="theme-color" content="#ff0066">
 
-    <!-- Canonical e link autore -->
-    <link rel="canonical" href="https://disquettesmusic.netlify.app/collaborate/" />
-    <link rel="author" title="about the author" href="https://disquettesmusic.netlify.app/" />
-    
-    <!-- Favicon e icone -->
-    <link rel="icon" sizes="16x16" href="/images/favicon.png" type="image/png" />
-    <link rel="icon" sizes="32x32" href="/images/favicon.png" type="image/png" />
-    <link rel="icon" sizes="128x128" href="/images/favicon-128x128.png" />
-    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-    
+    <!-- Canonical and author link -->
+    <link rel="canonical" href="https://disquettesmusic.netlify.app/">
+    <link rel="author" title="about the author" href="https://disquettesmusic.netlify.app/">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png">
+    <link rel="icon" type="image/png" sizes="128x128" href="/images/favicon-128x128.png">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+
     <!-- Social media meta tags -->
     <meta property="og:title" content="disquette•s | Electronic Music Producer">
     <meta property="og:description" content="Original electronic music productions, remixes and collaborations.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://disquettesmusic.netlify.app/">
+    <meta property="og:site_name" content="disquette•s">
     <meta property="og:image" content="https://disquettesmusic.netlify.app/images/LOGO-disquettes.png">
-    
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-    
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400..700&family=Space+Mono:wght@400;700&display=swap">
+
     <!-- Font Awesome icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="common/style.css">
-    
-    <!-- Schema.org per i motori di ricerca -->
+
+    <!-- Schema.org for search engines -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "MusicGroup",
       "name": "disquette•s",
-      "url": "https://disquettesmusic.netlify.app/collaborate/",
-      "image": "https://disquettesmusic.netlify.app/images/disquettes-social.jpg",
-      "description": "Produttore di musica elettronica",
+      "url": "https://disquettesmusic.netlify.app/",
+      "image": "https://disquettesmusic.netlify.app/images/disquettes_pic.jpg",
+      "description": "Electronic music producer",
       "genre": ["Balearicwave", "Electronic", "Synthwave", "Retrowave", "Chillwave", "House"],
       "sameAs": [
         "https://soundcloud.com/disquettes",
-        "https://open.spotify.com/intl-it/artist/0l0cLSyeAbCRXY4sxkH9kl"
+        "https://open.spotify.com/intl-it/artist/0l0cLSyeAbCRXY4sxkH9kl",
+        "https://disquette-s.bandcamp.com/",
+        "https://music.apple.com/it/artist/disquette-s/1380749859",
+        "https://www.youtube.com/@disquettes",
+        "https://www.instagram.com/disquettepop/"
       ]
     }
     </script>
 
+    <script defer src="common/main.js"></script>
     <script defer src="https://cloud.umami.is/script.js" data-website-id="d16804d0-332a-4946-9e7b-894e93b8aa40"></script>
 </head>
 
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
     <!-- Header -->
-    <header id="header">
+    <header id="header" data-sticky-offset="875">
     <div class="container">
         <div class="header-inner">
             <div class="logo-container">
                 <div class="logo">
-                    <span><img src="./images/favicon-128x128.png" alt="Logo"> disquette•s</span>
+                    <span><img src="./images/favicon-128x128.png" alt="" width="32" height="32"> disquette•s</span>
                     <span class="sub"></span>
                 </div>
-                <span class="cursor"></span>
+                <span class="cursor" aria-hidden="true"></span>
             </div>
-            
-            <button class="mobile-menu-toggle" aria-label="Toggle menu">
-                <i class="fas fa-bars"></i>
+
+            <button class="mobile-menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+                <i class="fas fa-bars" aria-hidden="true"></i>
             </button>
-            
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="index.html" class="active">home</a></li>
+
+            <nav aria-label="Main">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html" class="active" aria-current="page">home</a></li>
                     <li><a href="collaborate.html">collaborate</a></li>
                     <li><a href="music.html">music</a></li>
-                    
-                    <!-- Contenitore per le icone social nel menu mobile -->
+
+                    <!-- Social icons inside the mobile menu -->
                     <li class="mobile-social-container">
                         <div class="mobile-social-divider"></div>
                         <div class="mobile-social-title">Follow</div>
                         <div class="mobile-social-icons">
-                            <a href="https://disquette-s.bandcamp.com/" target="_blank" class="social-icon-mobile">
-                                <i class="fab fa-bandcamp"></i>
+                            <a href="https://disquette-s.bandcamp.com/" target="_blank" rel="noopener" class="social-icon-mobile" aria-label="Bandcamp">
+                                <i class="fab fa-bandcamp" aria-hidden="true"></i>
                             </a>
-                            <a href="https://open.spotify.com/intl-it/artist/0l0cLSyeAbCRXY4sxkH9kl" target="_blank" class="social-icon-mobile">
-                                <i class="fab fa-spotify"></i>
+                            <a href="https://open.spotify.com/intl-it/artist/0l0cLSyeAbCRXY4sxkH9kl" target="_blank" rel="noopener" class="social-icon-mobile" aria-label="Spotify">
+                                <i class="fab fa-spotify" aria-hidden="true"></i>
                             </a>
-                            <a href="https://www.instagram.com/disquettepop/" target="_blank" class="social-icon-mobile">
-                                <i class="fab fa-instagram"></i>
+                            <a href="https://www.instagram.com/disquettepop/" target="_blank" rel="noopener" class="social-icon-mobile" aria-label="Instagram">
+                                <i class="fab fa-instagram" aria-hidden="true"></i>
                             </a>
-                            <a href="https://music.apple.com/it/artist/disquette-s/1380749859" target="_blank" class="social-icon-mobile">
-                            <i class="fab fa-apple"></i>
+                            <a href="https://music.apple.com/it/artist/disquette-s/1380749859" target="_blank" rel="noopener" class="social-icon-mobile" aria-label="Apple Music">
+                                <i class="fab fa-apple" aria-hidden="true"></i>
                             </a>
-                            <a href="https://www.youtube.com/@disquettes" target="_blank" class="social-icon-mobile">
-                                <i class="fab fa-youtube"></i>
+                            <a href="https://www.youtube.com/@disquettes" target="_blank" rel="noopener" class="social-icon-mobile" aria-label="YouTube">
+                                <i class="fab fa-youtube" aria-hidden="true"></i>
                             </a>
                         </div>
                     </li>
                 </ul>
             </nav>
-            
-            <!-- Icone social nella versione desktop (nascoste su mobile) -->
+
+            <!-- Social icons on desktop (hidden on mobile) -->
             <div class="header-social desktop-only">
-                <a href="https://disquette-s.bandcamp.com/" target="_blank" class="social-icon-header">
-                    <i class="fab fa-bandcamp"></i>
+                <a href="https://disquette-s.bandcamp.com/" target="_blank" rel="noopener" class="social-icon-header" aria-label="Bandcamp">
+                    <i class="fab fa-bandcamp" aria-hidden="true"></i>
                 </a>
-                <a href="https://open.spotify.com/intl-it/artist/0l0cLSyeAbCRXY4sxkH9kl" target="_blank" class="social-icon-header">
-                    <i class="fab fa-spotify"></i>
+                <a href="https://open.spotify.com/intl-it/artist/0l0cLSyeAbCRXY4sxkH9kl" target="_blank" rel="noopener" class="social-icon-header" aria-label="Spotify">
+                    <i class="fab fa-spotify" aria-hidden="true"></i>
                 </a>
-                <a href="https://www.instagram.com/disquettepop/" target="_blank" class="social-icon-header">
-                    <i class="fab fa-instagram"></i>
+                <a href="https://www.instagram.com/disquettepop/" target="_blank" rel="noopener" class="social-icon-header" aria-label="Instagram">
+                    <i class="fab fa-instagram" aria-hidden="true"></i>
                 </a>
-                <a href="https://music.apple.com/it/artist/disquette-s/1380749859" target="_blank" class="social-icon-header">
-                    <i class="fab fa-apple"></i>
+                <a href="https://music.apple.com/it/artist/disquette-s/1380749859" target="_blank" rel="noopener" class="social-icon-header" aria-label="Apple Music">
+                    <i class="fab fa-apple" aria-hidden="true"></i>
                 </a>
-                <a href="https://www.youtube.com/@disquettes" target="_blank" class="social-icon-header">
-                    <i class="fab fa-youtube"></i>
+                <a href="https://www.youtube.com/@disquettes" target="_blank" rel="noopener" class="social-icon-header" aria-label="YouTube">
+                    <i class="fab fa-youtube" aria-hidden="true"></i>
                 </a>
-                
             </div>
         </div>
     </div>
 </header>
 
+<main id="main">
     <!-- Hero Section -->
     <section class="hero">
         <div class="container">
             <div class="hero-content">
                 <div class="hero-center">
-                    <img src="./images/covers/square-on-date-small.jpg" alt="Release Cover">
+                    <img src="./images/covers/square-on-date-small.jpg" alt="Square on Date cover artwork" width="800" height="800" fetchpriority="high">
                     <h1>'Square on Date'</h1>
                     <p>is out</p>
                 </div>
-                <a href="https://ditto.fm/square-on-date" class="btn" target="_blank">Listen now</a>
+                <a href="https://ditto.fm/square-on-date" class="btn" target="_blank" rel="noopener">Listen now</a>
                 <a href="music.html" class="btn btn-outline">Explore Music</a>
             </div>
         </div>
@@ -148,7 +156,7 @@
         <div class="container">
             <div class="about-container">
                 <div class="about-image">
-                    <img src="./images/disquettes_pic.jpg" alt="Luigi - disquette•s">
+                    <img src="./images/disquettes_pic.jpg" alt="Luigi - disquette•s" width="782" height="594" loading="lazy" decoding="async">
                 </div>
                 <div class="about-content">
                     <h2>disquette•s</h2>
@@ -166,13 +174,13 @@
                 <h2>discography</h2>
                 <p>Latest releases and tracks</p>
             </div>
-            
+
             <div class="discography-grid">
 
                 <div class="album-card">
-                    <a href="https://open.spotify.com/album/2A1JaZrkkDjYss6KcsyhW0?si=Y27KyQt2QjGf7L68O9LyVg" target="_blank">
+                    <a href="https://open.spotify.com/album/2A1JaZrkkDjYss6KcsyhW0" target="_blank" rel="noopener">
                     <div class="album-image">
-                        <img src="./images/covers/square-on-date-small.jpg" alt="Square on Date Cover"> 
+                        <img src="./images/covers/square-on-date-small.jpg" alt="Square on Date Cover" width="800" height="800" loading="lazy" decoding="async">
                     </div>
                     <div class="album-content">
                         <h3 class="album-title">Square on Date</h3>
@@ -182,9 +190,9 @@
                 </div>
 
                 <div class="album-card">
-                    <a href="https://open.spotify.com/intl-it/album/6bQbOFE2mELSGg0EymVffF?si=eQWKNhrTSWWz0V44Ic_DGg" target="_blank">
+                    <a href="https://open.spotify.com/intl-it/album/6bQbOFE2mELSGg0EymVffF" target="_blank" rel="noopener">
                     <div class="album-image">
-                        <img src="./images/covers/circle.jpg" alt="Circle Cover"> 
+                        <img src="./images/covers/circle-small.jpg" alt="Circle Cover" width="600" height="600" loading="lazy" decoding="async">
                     </div>
                     <div class="album-content">
                         <h3 class="album-title">Circle</h3>
@@ -194,10 +202,9 @@
                 </div>
 
                 <div class="album-card">
-                    <a href="https://open.spotify.com/intl-it/track/5glfZndmB31aMTSohQxdGZ?si=e75ac7b766eb45dd" target="_blank">
+                    <a href="https://open.spotify.com/intl-it/track/5glfZndmB31aMTSohQxdGZ" target="_blank" rel="noopener">
                     <div class="album-image">
-                        <img src="./images/covers/transmission.jpg" alt="Transmission Cover">
-                        
+                        <img src="./images/covers/transmission.jpg" alt="Transmission Cover" width="600" height="600" loading="lazy" decoding="async">
                     </div>
                     <div class="album-content">
                         <h3 class="album-title">Transmission</h3>
@@ -206,12 +213,11 @@
                     </div>
                     </a>
                 </div>
-                
+
                 <div class="album-card">
-                    <a href="https://open.spotify.com/album/4f3wnP0xZC5AnF3zgkDfjA?si=n61KLJieSAGKPUQjoOpzKQ" target="_blank">
+                    <a href="https://open.spotify.com/album/4f3wnP0xZC5AnF3zgkDfjA" target="_blank" rel="noopener">
                     <div class="album-image">
-                        <img src="./images/covers/runaway.jpg" alt="Runaway Cover">
-                        
+                        <img src="./images/covers/runaway.jpg" alt="Runaway Cover" width="600" height="600" loading="lazy" decoding="async">
                     </div>
                     <div class="album-content">
                         <h3 class="album-title">Runaway (2014-2024)</h3>
@@ -220,12 +226,11 @@
                     </div>
                     </a>
                 </div>
-                
+
                 <div class="album-card">
-                    <a href="https://open.spotify.com/album/0tgkGEtEoy6dzWuPX2nRo8?si=P8kR3-jRSFuIjfBWnZ76LA" target="_blank">
+                    <a href="https://open.spotify.com/album/0tgkGEtEoy6dzWuPX2nRo8" target="_blank" rel="noopener">
                     <div class="album-image">
-                        <img src="./images/covers/wecangoon.jpg" alt="We Can Go On Cover">
-                        
+                        <img src="./images/covers/wecangoon.jpg" alt="We Can Go On Cover" width="600" height="600" loading="lazy" decoding="async">
                     </div>
                     <div class="album-content">
                         <h3 class="album-title">We Can Go On</h3>
@@ -233,12 +238,11 @@
                     </div>
                     </a>
                 </div>
-                
+
                 <div class="album-card">
-                    <a href="https://open.spotify.com/album/7yrcUkcfykXT1uycCS8GTk?si=b0pFGARqRKm1Qz0328bDNw" target="_blank">
+                    <a href="https://open.spotify.com/album/7yrcUkcfykXT1uycCS8GTk" target="_blank" rel="noopener">
                     <div class="album-image">
-                        <img src="./images/covers/outsoon.jpg" alt="Out Soon Cover">
-                        
+                        <img src="./images/covers/outsoon.jpg" alt="Out Soon Cover" width="600" height="600" loading="lazy" decoding="async">
                     </div>
                     <div class="album-content">
                         <h3 class="album-title">Out Soon</h3>
@@ -246,12 +250,11 @@
                     </div>
                     </a>
                 </div>
-                
+
                 <div class="album-card">
-                    <a href="https://open.spotify.com/intl-it/track/7JGlNpMLsrX1FSXKrJhBbR?si=baafc23774044d81" target="_blank">
+                    <a href="https://open.spotify.com/intl-it/track/7JGlNpMLsrX1FSXKrJhBbR" target="_blank" rel="noopener">
                     <div class="album-image">
-                        <img src="./images/covers/fv.jpg" alt="Frostbitten Visions Cover">
-                        
+                        <img src="./images/covers/fv.jpg" alt="Frostbitten Visions Cover" width="600" height="600" loading="lazy" decoding="async">
                     </div>
                     <div class="album-content">
                         <h3 class="album-title">Frostbitten Visions</h3>
@@ -259,12 +262,11 @@
                     </div>
                     </a>
                 </div>
-                
+
                 <div class="album-card">
-                    <a href="https://open.spotify.com/intl-it/track/2YodSwwaugk74OTUa2itIS?si=1b79a29b670540e8" target="_blank">
+                    <a href="https://open.spotify.com/intl-it/track/2YodSwwaugk74OTUa2itIS" target="_blank" rel="noopener">
                     <div class="album-image">
-                        <img src="./images/covers/oppalla.jpg" alt="Oppalla Cover">
-                        
+                        <img src="./images/covers/oppalla.jpg" alt="Oppalla Cover" width="384" height="384" loading="lazy" decoding="async">
                     </div>
                     <div class="album-content">
                         <h3 class="album-title">Oppalla</h3>
@@ -274,10 +276,9 @@
                 </div>
 
                 <div class="album-card">
-                    <a href="https://www.discogs.com/release/13799810-Disquettes-Secret-Selection-11" target="_blank">
+                    <a href="https://www.discogs.com/release/13799810-Disquettes-Secret-Selection-11" target="_blank" rel="noopener">
                         <div class="album-image">
-                            <img src="./images/covers/secretselection11.jpg" alt="Secret Selection #11 Cover">
-                            
+                            <img src="./images/covers/secretselection11.jpg" alt="Secret Selection #11 Cover" width="600" height="600" loading="lazy" decoding="async">
                         </div>
                         <div class="album-content">
                             <h3 class="album-title">Secret Selection #11</h3>
@@ -287,21 +288,21 @@
                 </div>
 
             </div>
-            
-            <div class="text-center" style="margin-top: var(--space-xl);">
+
+            <div class="text-center mt-xl">
                 <a href="music.html" class="btn">Browse full library</a>
             </div>
         </div>
     </section>
-    
-    <!-- Services Section 
+
+    <!-- Services Section
     <section id="services" class="section" style="background-color: #f5f5f5;">
         <div class="container">
             <div class="section-header">
                 <h2>collaboration</h2>
                 <p>Audio services for artists and brands</p>
             </div>
-            
+
             <div class="services-grid">
                 <div class="service-card">
                     <div class="service-icon">
@@ -311,7 +312,7 @@
                     <p>Original tracks with a focus on sound quality and distinct character. No cookie-cutter productions.</p>
                     <a href="collaborate.html" class="btn btn-outline">Learn more</a>
                 </div>
-                
+
                 <div class="service-card">
                     <div class="service-icon">
                         <i class="fas fa-random"></i>
@@ -320,7 +321,7 @@
                     <p>New versions that respect your original while bringing fresh perspective and energy.</p>
                     <a href="collaborate.html" class="btn btn-outline">Learn more</a>
                 </div>
-                
+
                 <div class="service-card">
                     <div class="service-icon">
                         <i class="fas fa-sliders-h"></i>
@@ -334,55 +335,53 @@
     </section>
     -->
 
-
-    
     <!-- Contact Section -->
-    <section id="contact" class="section" style="background-color: #f5f5f5;">
+    <section id="contact" class="section section-muted">
         <div class="container">
             <div class="section-header">
                 <h2>contact</h2>
                 <p>Get in touch for collaborations and inquiries</p>
             </div>
-            
+
             <div class="contact-grid">
                 <div class="contact-card">
                     <h3>Direct Contact</h3>
                     <p>Got a project in mind or just want to connect?</p>
-                    <a href="mailto:disquettesmusic@gmail.com" class="btn" style="margin-top: var(--space-md);">
-                        <i class="fas fa-envelope"></i> Email me
+                    <a href="mailto:disquettesmusic@gmail.com" class="btn mt-md">
+                        <i class="fas fa-envelope" aria-hidden="true"></i> Email me
                     </a>
-                    <p style="margin-top: var(--space-md);">Also available on:</p>
-                    <a href="https://soundbetter.com/profiles/125093-luigi-porcino" target="_blank" class="btn btn-outline" style="margin-top: var(--space-xs);">
-                        <i class="fas fa-external-link-alt"></i> SoundBetter
+                    <p class="mt-md">Also available on:</p>
+                    <a href="https://soundbetter.com/profiles/125093-luigi-porcino" target="_blank" rel="noopener" class="btn btn-outline mt-xs">
+                        <i class="fas fa-external-link-alt" aria-hidden="true"></i> SoundBetter
                     </a>
                 </div>
-                
+
                 <div class="contact-card">
                     <h3>Connect</h3>
                     <ul class="contact-links">
                         <li>
-                            <a href="https://disquette-s.bandcamp.com/" target="_blank">
-                                <i class="fab fa-bandcamp"></i> Bandcamp
+                            <a href="https://disquette-s.bandcamp.com/" target="_blank" rel="noopener">
+                                <i class="fab fa-bandcamp" aria-hidden="true"></i> Bandcamp
                             </a>
                         </li>
                         <li>
-                            <a href="https://open.spotify.com/intl-it/artist/0l0cLSyeAbCRXY4sxkH9kl" target="_blank">
-                                <i class="fab fa-spotify"></i> Spotify
+                            <a href="https://open.spotify.com/intl-it/artist/0l0cLSyeAbCRXY4sxkH9kl" target="_blank" rel="noopener">
+                                <i class="fab fa-spotify" aria-hidden="true"></i> Spotify
                             </a>
                         </li>
                         <li>
-                            <a href="https://soundcloud.com/disquettes" target="_blank">
-                                <i class="fab fa-soundcloud"></i> SoundCloud
+                            <a href="https://soundcloud.com/disquettes" target="_blank" rel="noopener">
+                                <i class="fab fa-soundcloud" aria-hidden="true"></i> SoundCloud
                             </a>
                         </li>
                         <li>
-                            <a href="https://www.instagram.com/disquettepop/" target="_blank">
-                                <i class="fab fa-instagram"></i> Instagram
+                            <a href="https://www.instagram.com/disquettepop/" target="_blank" rel="noopener">
+                                <i class="fab fa-instagram" aria-hidden="true"></i> Instagram
                             </a>
                         </li>
                         <li>
-                            <a href="https://www.instagram.com/komopop/" target="_blank">
-                                <i class="fas fa-flask"></i> Experiments
+                            <a href="https://www.instagram.com/komopop/" target="_blank" rel="noopener">
+                                <i class="fas fa-flask" aria-hidden="true"></i> Experiments
                             </a>
                         </li>
                     </ul>
@@ -390,41 +389,39 @@
             </div>
         </div>
     </section>
-    
+</main>
 
-    
     <!-- Footer -->
     <footer>
         <div class="container">
             <div class="footer-grid">
                 <div>
                     <div class="logo footer-logo">
-                        <span><img src="./images/favicon-128x128.png" alt="Logo"> disquette•s</span>
+                        <span><img src="./images/favicon-128x128.png" alt="" width="32" height="32" loading="lazy"> disquette•s</span>
                     </div>
 
-              
                     <div class="footer-social">
-                        <a href="https://disquette-s.bandcamp.com/" target="_blank" class="social-icon">
-                            <i class="fab fa-bandcamp"></i>
+                        <a href="https://disquette-s.bandcamp.com/" target="_blank" rel="noopener" class="social-icon" aria-label="Bandcamp">
+                            <i class="fab fa-bandcamp" aria-hidden="true"></i>
                         </a>
-                        <a href="https://open.spotify.com/intl-it/artist/0l0cLSyeAbCRXY4sxkH9kl" target="_blank" class="social-icon">
-                            <i class="fab fa-spotify"></i>
+                        <a href="https://open.spotify.com/intl-it/artist/0l0cLSyeAbCRXY4sxkH9kl" target="_blank" rel="noopener" class="social-icon" aria-label="Spotify">
+                            <i class="fab fa-spotify" aria-hidden="true"></i>
                         </a>
-                        <a href="https://soundcloud.com/disquettes" target="_blank" class="social-icon">
-                            <i class="fab fa-soundcloud"></i>
+                        <a href="https://soundcloud.com/disquettes" target="_blank" rel="noopener" class="social-icon" aria-label="SoundCloud">
+                            <i class="fab fa-soundcloud" aria-hidden="true"></i>
                         </a>
-                        <a href="https://www.instagram.com/disquettepop/" target="_blank" class="social-icon">
-                            <i class="fab fa-instagram"></i>
+                        <a href="https://www.instagram.com/disquettepop/" target="_blank" rel="noopener" class="social-icon" aria-label="Instagram">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
                         </a>
-                        <a href="https://music.apple.com/it/artist/disquette-s/1380749859" target="_blank" class="social-icon">
-                            <i class="fab fa-apple"></i>
+                        <a href="https://music.apple.com/it/artist/disquette-s/1380749859" target="_blank" rel="noopener" class="social-icon" aria-label="Apple Music">
+                            <i class="fab fa-apple" aria-hidden="true"></i>
                         </a>
-                        <a href="https://www.youtube.com/@disquettes" target="_blank" class="social-icon">
-                            <i class="fab fa-youtube"></i>
+                        <a href="https://www.youtube.com/@disquettes" target="_blank" rel="noopener" class="social-icon" aria-label="YouTube">
+                            <i class="fab fa-youtube" aria-hidden="true"></i>
                         </a>
                     </div>
                 </div>
-                
+
                 <div>
                     <h3 class="footer-heading">Navigation</h3>
                     <ul class="footer-links">
@@ -433,84 +430,20 @@
                         <li><a href="music.html">Music</a></li>
                     </ul>
                 </div>
-                
+
                 <div>
                     <h3 class="footer-heading">Contact</h3>
                     <ul class="footer-links">
                         <li><a href="mailto:disquettesmusic@gmail.com">disquettesmusic@gmail.com</a></li>
-                        <li><a href="https://soundbetter.com/profiles/125093-luigi-porcino" target="_blank">SoundBetter</a></li>
+                        <li><a href="https://soundbetter.com/profiles/125093-luigi-porcino" target="_blank" rel="noopener">SoundBetter</a></li>
                     </ul>
                 </div>
             </div>
-            
+
             <div class="copyright">
                 <p>&copy; Design by disquette•s</p>
             </div>
         </div>
     </footer>
-    
-    <!-- JavaScript -->
-    <script>
-        // Toggle mobile menu
-        const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
-        const navLinks = document.querySelector('.nav-links');
-        
-        mobileMenuToggle.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-        });
-        
-
-        
-       // Script per il menu di navigazione fisso
-document.addEventListener('DOMContentLoaded', function() {
-    const header = document.getElementById('header');
-    const scrollThreshold = 875;
-    let headerHeight;
-    let isSticky = false;
-    
-    // Misura l'altezza dell'header prima che diventi fisso
-    function measureHeaderHeight() {
-        if (!isSticky) {
-            headerHeight = header.offsetHeight;
-        }
-    }
-    
-    function handleNavigation() {
-        const currentScrollTop = window.scrollY;
-        
-        // Se non abbiamo ancora l'altezza dell'header, misuriamola
-        if (!headerHeight) {
-            measureHeaderHeight();
-        }
-        
-        if (currentScrollTop > scrollThreshold) {
-            if (!isSticky) {
-                // Applica padding al body PRIMA di rendere l'header fisso
-                document.body.style.paddingTop = headerHeight + 'px';
-                // Poi rendi l'header fisso
-                header.classList.add('sticky-nav');
-                isSticky = true;
-            }
-        } else {
-            if (isSticky) {
-                // Rimuovi la classe sticky
-                header.classList.remove('sticky-nav');
-                // Rimuovi il padding dal body DOPO aver rimosso la classe sticky
-                document.body.style.paddingTop = '0';
-                isSticky = false;
-            }
-        }
-    }
-    
-    window.addEventListener('scroll', handleNavigation);
-    window.addEventListener('resize', measureHeaderHeight);
-    
-    // Inizializzazione
-    measureHeaderHeight();
-    handleNavigation();
-});
-
-
-    </script>
 </body>
 </html>
